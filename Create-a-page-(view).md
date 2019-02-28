@@ -1,4 +1,3 @@
-## Create a page (view)
 To create a page simply create a php file in `app/views/`. We will call our page `test.php`. Your php page should contain the following code:
 ```html
 <head>
@@ -28,7 +27,7 @@ The `components/view_includes.php` include is more dynamic. In short, it will ad
 
 ---
 
-### Adding some content
+## Adding some content
 Next we will add some content to the page. Edit `app/views/test.php` with the following:
 ```html
 <head>
