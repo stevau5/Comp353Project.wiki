@@ -1,4 +1,4 @@
-#### Table Of Contents:
+## Table Of Contents:
 - [Software & Technologies](https://github.com/stevau5/Comp353Project/wiki/Software-&-Technologies)
 - [[Connecting to MySQL database|Connecting-to-MySQL-database]]
 - [[Getting Started|Getting-Started]]
