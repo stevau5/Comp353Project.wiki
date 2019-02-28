@@ -1,4 +1,4 @@
 #### Table Of Contents:
-- [Connecting to MySQL database](#ConnectingToDB)
-- [Technologies](#Technologies)
-- [Getting Started](#GettingStarted)
+- [[Technologies|Technologies]]
+- [[Connecting to MySQL database|Connecting-to-MySQL-database]]
+- [[Getting Started|Getting-Started]]
