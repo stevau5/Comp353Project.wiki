@@ -67,3 +67,6 @@ Now if you reload the page you will see highlight.js syntax highlighting applied
 
 Now you may be wondering, what is `$view` and `$data`? These variables are available within every view you create. `$view` is the name of the view, in our case `test`. `$data` is an [associative array](http://php.net/manual/en/language.types.array.php) containing the [query string](https://en.wikipedia.org/wiki/Query_string) parameters. So for example, if you change the url to `localhost/COMP353Project/test?id=1&name=bob&friends[]=dot&friends[]=enzo&friends[]=frisket&friends[]=phong` you should get the following output in the code block:
 ![create-a-page-(view)_1.png](https://github.com/stevau5/Comp353Project/blob/master/docs/wiki/assets/create-a-page-(view)_1.png)
+
+Next see:
+- [Database Objects (model)](https://github.com/stevau5/Comp353Project/wiki/Database-Objects-(model))
