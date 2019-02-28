@@ -1,5 +1,4 @@
-## <a name="ConnectingToDB"></a>Connecting to MySQL database:
-### SSH Into School Computers
+## SSH Into School Computers
 **Using some software like [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) or plain terminal:**
 
 `$ ssh <your-own-encs-username>@login.encs.concordia.ca`
@@ -27,7 +26,7 @@ select * from table_name;
 
 ---
 
-### Connect MySQL Workbench to production database
+## Connect MySQL Workbench to production database
 **Using [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) software:**
 
 Open up MySQL Workbench and in the top menu click `database` > `connect to database`.
