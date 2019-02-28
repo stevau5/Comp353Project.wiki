@@ -1,6 +1,4 @@
-## Getting Started
-
-### Running the app locally
+## Running the app locally
 Clone the repo to your web server's root directory.
 If you are using [XAMPP](https://www.apachefriends.org/index.html) then it should be `xampp/htdocs/`
 
