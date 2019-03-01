@@ -4,6 +4,7 @@
 - [Atom](https://atom.io/) - A hackable text editor for the 21st Century ;)
 - [XAMPP](https://www.apachefriends.org/index.html) - Apache PHP development environment
 - [MySQL Workbench](https://www.mysql.com/products/workbench/) - visual database design tool
+- [GitKraken](https://www.gitkraken.com/git-client) - GUI git client
 
 ## Technologies
 ### Required:
