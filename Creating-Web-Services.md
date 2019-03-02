@@ -62,7 +62,11 @@ So now that we made a web service let's use it. Open the file `app/views/test.ph
     <?php include 'components/head.php' ?>
     <link rel="stylesheet" href="./public/css/lib/highlight/custom.css" />
     <script type="text/javascript" src="./public/js/lib/highlight/highlight.pack.js"></script>
+
+    <!-- This code was added -->
     <script type="text/javascript" src="./public/js/lib/axios/axios.min.js"></script>
+    <!-- end -->
+
     <?php include 'components/view_includes.php' ?>
     <title>test</title>
 </head>
