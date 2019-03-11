@@ -113,4 +113,4 @@ $(document).ready(() => {
 });
 ```
 Now save the files and reload the page. You should get something that looks like the following:
-![creating-web-services_1.png](https://github.com/stevau5/Comp353Project/blob/master/docs/wiki/assets/creating-web-services_1.png)
+![creating-web-services_1.png](https://github.com/stevau5/Comp353Project/blob/master/wiki/assets/creating-web-services_1.png)
