@@ -1,6 +1,6 @@
 > **Prior Assumption:** I assume that you have read and understood [Create a page (view)](https://github.com/stevau5/Comp353Project/wiki/Create-a-page-(view)) and [Create Data Objects (model)](https://github.com/stevau5/Comp353Project/wiki/Creating-Data-Objects-(Model)) and that you have created the files described in those articles.
 
-A <a href="https://en.wikipedia.org/wiki/Web_service" target="_blank">Web Service</a> is any piece of software that makes itself available to other applications/systems and communicates over the internet. Most sites will make these services available via an [API](https://en.wikipedia.org/wiki/Application_programming_interface). We will do the same for our app. Note that the web services in our app will return (echo) and receive (through PUT and POST requests) data in JSON format.
+A [Web Service](https://en.wikipedia.org/wiki/Web_service) is any piece of software that makes itself available to other applications/systems and communicates over the internet. Most sites will make these services available via an [API](https://en.wikipedia.org/wiki/Application_programming_interface). We will do the same for our app. Note that the web services in our app will return (echo) and receive (through PUT and POST requests) data in JSON format.
 
 ## Creating a web service
 We will create a new web service. Create the file `api/example.php` and add the following:
