@@ -69,4 +69,4 @@ Now you may be wondering, what is `$view` and `$data`? These variables are avail
 ![create-a-page-(view)_1.png](https://github.com/stevau5/Comp353Project/blob/master/wiki/assets/create-a-page-(view)_1.png)
 
 Next see:
-- [Database Objects (model)](https://github.com/stevau5/Comp353Project/wiki/Database-Objects-(model))
+- [Database Objects (model)](https://github.com/stevau5/Comp353Project/wiki/Creating-Data-Objects-(Model))
